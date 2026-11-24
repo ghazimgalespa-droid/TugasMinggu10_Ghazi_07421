@@ -1,0 +1,1 @@
+# TugasMinggu10_Ghazi_07421
